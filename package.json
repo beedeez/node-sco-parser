@@ -22,7 +22,7 @@
     "xml2js": "~0.4.19",
     "xmldom": "^0.1.27",
     "xpath": "0.0.27",
-    "yauzl": "^2.10.0"
+    "yauzl": "^3.4.0"
   },
   "devDependencies": {
     "tap": "^11.1.2"
